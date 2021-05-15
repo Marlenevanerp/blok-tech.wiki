@@ -1,6 +1,8 @@
 ## Requirements list
+Uit de 5 jobstories heb ik 1 jobstory gekozen waarvan ik denk dat ik daar mee goed op verder kan borduren.
+
 Gekozen jobstory: 
-> 3. Wanneer ik op de homepagina ben wil ik op een button kunnen klikken, zodat ik met ze in contact kan komen. 
+> 3. Wanneer ik mijn account aanmaak wil ik uit verschillende soorten huidtypes kiezen, zodat ik mensen vind die hetzelfde probleem hebben.
 
 ## Requirements list
 Gebruikerseisen:
