@@ -9,9 +9,9 @@ Tijdens Blok-tech heb ik gewerkt aan opdrachten van Frontend development 2, Back
 
 
 ## Frontend
-* [Week 1](https://github.com/123rvb123/Project-tech/wiki/Frontend-Developtment-2---week-1)
-* [Week 2](https://github.com/123rvb123/Project-tech/wiki/Frontend-Developtment-2-week-2)
-* [Week 3 ](https://github.com/123rvb123/Project-tech/wiki/Frontend-Developtment-2-week-3)
+* [Week 1](https://github.com/Marlenevanerp/blok-tech/wiki/Frontend-week-1)
+* [Week 2]
+* [Week 3]
 
 ## Backend
 * [Version Control]()
@@ -20,6 +20,6 @@ Tijdens Blok-tech heb ik gewerkt aan opdrachten van Frontend development 2, Back
 * [Feedback]()
 * [Progress]()
 * [Resources]()
-* [Template Engines](https://github.com/123rvb123/Project-tech/wiki/Template-engines)
-* [Hoe werkt git?](https://github.com/123rvb123/Project-tech/wiki/Hoe-werkt-git%3F)
-* [EJS](https://github.com/123rvb123/Project-tech/wiki/EJS)
+* [Template Engines]
+* [Hoe werkt git?]
+* [EJS]
