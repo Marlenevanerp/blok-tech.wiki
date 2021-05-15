@@ -1,0 +1,1 @@
+In de eerste week ben ik aan de slag gegaan met het schetsen van mijn app. 
