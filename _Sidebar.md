@@ -1,4 +1,5 @@
 ## Blok-Tech
+Tijdens Blok-tech heb ik gewerkt aan opdrachten van Frontend development 2, Backend development & project Tech.
 
 ## Concept
 * [Concept](https://github.com/123rvb123/Project-tech/wiki/Job-stories)
