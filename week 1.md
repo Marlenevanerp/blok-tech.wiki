@@ -1,0 +1,34 @@
+## Progressive Enhancement 
+Het woord progressive enhancement werd in 2003 voor het eerst gebruikt door Nick Finck. Dat is alweer jaren geleden, maar het woord Progressive enhancement is nog net zo belangrijk dan toen het voor het eerst werd gebruikt.
+
+De laatste jaren is de diversieteit van verschillende apparaten flink gestegen. Daardoor is de verschiedenheid tussen de apparaten ook gaan groeien en uiteindelijk hebben we te maken met verschillen browsermogelijkheden. En daar komt PE van pas. Als developers willen we bij moderne smartphones en nieuwe desktopgebruikers de focus leggen op het interactieve deel. Echter is het ook nog van belang dat wat oudere browsers en devices blijven ondersteunen. Dit is te realiseren door te ontwikkelen vanuit PE. We starten met een eenvoudige bruikbare ervaring, en verrijken de gebruikerservaring stap voor stap wanneer we er zeker van zijn dat browsers deze verrijking ondersteunen.
+ 
+
+Progressive enhancement is een strategisch ontwerpfilosofie die een foundation legt voor essentiele inhoud en functionaliteit biedt aan gebruikers. De best mogelijke ervaring wordt alleen geboden aan gebruikers van de modernste browsers die alle vereiste code kunnen uitvoeren. 
+
+De PE strategie bestaat uit de volgende kernbegrippen:
+* > Basisinhoud moet toegankelijk zijn voor alle webbrowsers
+* > De basisfunctionaliteit moet toegankelijk zijn voor alle webbrowsers
+* > Dunne, semantische opmaak bevat alle inhoud
+* > Verbeterde lay-out wordt geleverd door extern gekoppelde CSS
+* > Verbeterd gedrag wordt geleverd door onopvallend, extern gekoppeld JavaScript
+* > De voorkeuren van de webbrowser van de eindgebruiker worden gerespecteerd
+
+### Hoe werkt het?
+Inhoud is de reden waarom we om te beginnen websites maken. Sommige sites verspreiden het, sommigen verzamelen het, sommigen vragen het, sommigen manipuleren het en sommigen doen zelfs al het bovenstaande, maar ze hebben het allemaal nodig. Dat maakt progressieve verbetering een geschikter paradigma.
+
+In het artikel van Aaron gustafon beschrijft hij progressive enhancement als een pinda m&m (bron). De binnenkant van de pinda m&m (de pinda) is de content die je als eerst moet aanpakken. De chocolade laag is de presentatie, dus hoe het eruit ziet (CSS) en de buitenste laag is de client-side-scripting (javascript).
+Ontwikkelen met progressieve verbetering is eigenlijk vrij eenvoudig als u het concept eenmaal begrijpt en in de praktijk begint te brengen
+
+
+
+## APA Bronnenlijst
+
+* Ontwikkelen met progressive enhancement · Fronteers. (z.d.). Fronteers. Geraadpleegd op 19 april 2021, van https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
+
+* Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2020, 15 september). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+
+* freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+***
+
+***
