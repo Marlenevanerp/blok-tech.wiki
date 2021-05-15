@@ -25,7 +25,7 @@ Ontwikkelen met progressieve verbetering is eigenlijk vrij eenvoudig als u het c
 Een array is een rij met gegevens van hetzelfde type. Deze rij wordt ook wel elementen genoemt, deze elementen kunnen worden bereikt met zijn index. De index is de positie waarop het element zich bevindt. De index begint met altijd op het getal 0.
 
 Hier onder een aantal voorbeelden hoe een array eruit ziet. 
-<img src="array.png" alt="Array voorbeeld">
+<img src="Array.png" alt="Array voorbeeld">
 
 
 # Chapter 13: JavaScript and the Browser
