@@ -27,8 +27,20 @@ Een array is een rij met gegevens van hetzelfde type. Deze rij wordt ook wel ele
 Hier onder een aantal voorbeelden hoe een array eruit ziet. 
 <img src="Array.png" alt="Array voorbeeld">
 
+### Properties 
+Als we het hebben over arrays komen er ook porperties aanbod. Er zijn 2 verschillende voorbeelden van properties: MyString.lenght & Math.max 
+
+Length staat voor de lengte van de value en Math.max staat voor het maximum van een bepaalde value. In de taal Javascript hebben bijna alle values properties, behalve "Null" en undefined"
+
+### Methods
+
+### Objects
+
+### JSON
+
 
 # Chapter 13: JavaScript and the Browser
+
 
 # Chapter 14: The Document Object Model
 
