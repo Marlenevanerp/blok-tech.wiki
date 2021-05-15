@@ -1,5 +1,4 @@
-## Backend
-* [Version Control]()
+## Blok-Tech
 
 ## Concept
 * [Concept](https://github.com/123rvb123/Project-tech/wiki/Job-stories)
@@ -12,6 +11,10 @@
 * [Week 1](https://github.com/123rvb123/Project-tech/wiki/Frontend-Developtment-2---week-1)
 * [Week 2](https://github.com/123rvb123/Project-tech/wiki/Frontend-Developtment-2-week-2)
 * [Week 3 ](https://github.com/123rvb123/Project-tech/wiki/Frontend-Developtment-2-week-3)
+
+## Backend
+* [Version Control]()
+
 ## Project research
 * [Feedback]()
 * [Progress]()
