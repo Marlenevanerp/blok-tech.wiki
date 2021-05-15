@@ -21,6 +21,12 @@ In het artikel van Aaron gustafon beschrijft hij progressive enhancement als een
 Ontwikkelen met progressieve verbetering is eigenlijk vrij eenvoudig als u het concept eenmaal begrijpt en in de praktijk begint te brengen.
 
 # Chapter 4: Data Structures: Object and Arrays
+### Array 
+Een array is een rij met gegevens van hetzelfde type. Deze rij wordt ook wel elementen genoemt, deze elementen kunnen worden bereikt met zijn index. De index is de positie waarop het element zich bevindt. De index begint met altijd op het getal 0.
+
+Hier onder een aantal voorbeelden hoe een array eruit ziet. 
+<img src="array.png" alt="Array voorbeeld">
+
 
 # Chapter 13: JavaScript and the Browser
 
