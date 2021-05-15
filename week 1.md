@@ -18,9 +18,19 @@ De PE strategie bestaat uit de volgende kernbegrippen:
 Inhoud is de reden waarom we om te beginnen websites maken. Sommige sites verspreiden het, sommigen verzamelen het, sommigen vragen het, sommigen manipuleren het en sommigen doen zelfs al het bovenstaande, maar ze hebben het allemaal nodig. Dat maakt progressieve verbetering een geschikter paradigma.
 
 In het artikel van Aaron gustafon beschrijft hij progressive enhancement als een pinda m&m (bron). De binnenkant van de pinda m&m (de pinda) is de content die je als eerst moet aanpakken. De chocolade laag is de presentatie, dus hoe het eruit ziet (CSS) en de buitenste laag is de client-side-scripting (javascript).
-Ontwikkelen met progressieve verbetering is eigenlijk vrij eenvoudig als u het concept eenmaal begrijpt en in de praktijk begint te brengen
+Ontwikkelen met progressieve verbetering is eigenlijk vrij eenvoudig als u het concept eenmaal begrijpt en in de praktijk begint te brengen.
 
+# Chapter 4: Data Structures: Object and Arrays
 
+# Chapter 13: JavaScript and the Browser
+
+# Chapter 14: The Document Object Model
+
+## Scope
+
+## Closure
+
+## Hoisting
 
 ## APA Bronnenlijst
 
