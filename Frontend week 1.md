@@ -26,11 +26,6 @@ Ontwikkelen met progressieve verbetering is eigenlijk vrij eenvoudig als u het c
 
 # Chapter 14: The Document Object Model
 
-## Scope
-
-## Closure
-
-## Hoisting
 
 ## APA Bronnenlijst
 
