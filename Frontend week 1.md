@@ -40,6 +40,23 @@ Length staat voor de lengte van de value en Math.max staat voor het maximum van 
 
 
 # Chapter 13: JavaScript and the Browser
+Computers begon allemaal met een kabel die naar de andere computer werd gelijd, maar mensen ging verder nadenken. Wat nou als alle computers over de hele wereld verbonden waren? Sinds 1950 zijn er computers op de wereld en zijn op de dag vandaag net zo belangrijk. Met het internet is iedereen verbonden. 
+
+Een manier om te communiceren over een netwerk is het Netwerk protocol. Een goed voorbeeld van een protocool is HTTP (Hypertext Transfer Protocol) 
+
+### TCP
+
+
+### World Wide Web
+
+### HTML
+HTML is eigenlijk de basis van elke website. Een HTML document bestaat uit links, text, paragraven en headings. 
+
+### Javascript 
+Door gebruik te maken van javascript til je je HTML naar een ander level. Je hebt binnen javascript ook inline javascript. Dit is alleen niet aangeraden. Als je Javascript apart in een bestand plaatst heeft het als voordeel dat je je script in meer dan 1 pagina kan gebruiken en dat het gedrag (javascript) gescheiden wordt gehouden van de inhoud (HTML)
+
+### Sandbox
+Het begrip Sandbox komt van het woord Sandboxing. Sandboxing isoleert een bestanden zodat programma's niet naar je bestanden in je computer kan kijken.
 
 
 # Chapter 14: The Document Object Model
