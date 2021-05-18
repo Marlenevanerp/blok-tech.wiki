@@ -5,6 +5,7 @@ Tijdens Blok-tech heb ik gewerkt aan opdrachten van Frontend development 2, Back
 * [Concept](https://github.com/Marlenevanerp/blok-tech/wiki/Concept)
 * [5 Job stories](https://github.com/Marlenevanerp/blok-tech/wiki/5-Job-stories)
 * [Requirements list](https://github.com/Marlenevanerp/blok-tech/wiki/Requirements-list)
+*  Wireframes
 
 
 
