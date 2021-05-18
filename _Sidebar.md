@@ -17,9 +17,4 @@ Tijdens Blok-tech heb ik gewerkt aan opdrachten van Frontend development 2, Back
 * [Version Control]()
 
 ## Project research
-* [Feedback]()
-* [Progress]()
-* [Resources]()
-* [Template Engines]
-* [Hoe werkt git?]
-* [EJS]
+
