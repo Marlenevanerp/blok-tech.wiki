@@ -32,12 +32,9 @@ Als we het hebben over arrays komen er ook porperties aanbod. Er zijn 2 verschil
 
 Length staat voor de lengte van de value en Math.max staat voor het maximum van een bepaalde value. In de taal Javascript hebben bijna alle values properties, behalve "Null" en undefined"
 
-### Methods
 
-### Objects
-
-### JSON
-
+### JSON (Javascript Object Notation )
+JSON wordt gebruikt als een data storage en communicatie middel voor het web. Het is bijna hetzelfde hoe je arrays en objects schrijft, alleen is het bij JSON zo dat de properties tussen dubbele quotes staan.
 
 # Chapter 13: JavaScript and the Browser
 Computers begon allemaal met een kabel die naar de andere computer werd gelijd, maar mensen ging verder nadenken. Wat nou als alle computers over de hele wereld verbonden waren? Sinds 1950 zijn er computers op de wereld en zijn op de dag vandaag net zo belangrijk. Met het internet is iedereen verbonden. 
@@ -45,9 +42,10 @@ Computers begon allemaal met een kabel die naar de andere computer werd gelijd, 
 Een manier om te communiceren over een netwerk is het Netwerk protocol. Een goed voorbeeld van een protocool is HTTP (Hypertext Transfer Protocol) 
 
 ### TCP
-
+De computer moetn wachten tot er een input (client) is of een output (luisteraar) word uitgevoerd. Voor een machine heb je  verschillende communicatie mogelijkheden nodig. Daarom heeft elke output (luisteraar) verschillende porten. SMTOP protocol bevindt zich bijvoorbeeld op port 25. Een andere computer kan connectie maken via dat specifieke poort. De andere computer die luistert is de server. De computer die input geeft is de client
 
 ### World Wide Web
+WWW staat voor een set protocols en formats dat er voorzorgd dat wij pagina's kunnen bezoeken. Om hieraan mee te doen heb je een machine nodig die luistert op port 80, zodat andere computers kunnen vragen naar andere documenten. Elk computer die verbinding heeft, heeft een IP adres. IP adressen komen ook voor bij websites, maar om het makkelijker te maken hebben website namen inplaats van cijfers.
 
 ### HTML
 HTML is eigenlijk de basis van elke website. Een HTML document bestaat uit links, text, paragraven en headings. 
@@ -60,6 +58,7 @@ Het begrip Sandbox komt van het woord Sandboxing. Sandboxing isoleert een bestan
 
 
 # Chapter 14: The Document Object Model
+
 
 
 ## APA Bronnenlijst
